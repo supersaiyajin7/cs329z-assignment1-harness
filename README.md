@@ -1,5 +1,7 @@
 ![Agent Harness: CS329Z Assignment 1](assets/agent-harness.png)
 
+Planning to wing this !
+
 # CS329Z Assignment 1: Building an Agent Harness
 
 This is the starter repository for Assignment 1.
